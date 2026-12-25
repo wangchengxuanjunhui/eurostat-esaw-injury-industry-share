@@ -1,0 +1,224 @@
+{
+  "gate_text": {
+    "md": {
+      "rc": 0,
+      "log": "gate_text_gateC_zh_v1_md.txt",
+      "verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "docx": {
+      "rc": 0,
+      "log": "gate_text_gateC_zh_v1_docx.txt",
+      "verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "strobe": {
+      "rc": 0,
+      "log": "gate_text_gateC_zh_v1_strobe.txt",
+      "verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    }
+  },
+  "pdf": {
+    "pages": 9,
+    "chars": 32254,
+    "per_page": [
+      4739,
+      3237,
+      4146,
+      3793,
+      4196,
+      4991,
+      5000,
+      1025,
+      1119
+    ],
+    "per_page_min": 1025,
+    "per_page_max": 5000,
+    "short_pages": [],
+    "blank_pages": [],
+    "page_starts": [
+      "1 欧洲21 个行业职业事故伤",
+      "2 农业事故统计口径存在差异[",
+      "3 28 国，20 国入主样本",
+      "4 3.6 行业层致死构成与配",
+      "5 行业特异谱为国家与行业事故",
+      "6 investigation",
+      "7 代码 伤害类型 202",
+      "8 燃气、蒸汽与空调供应，E",
+      "9 图3 2024 年行业"
+    ],
+    "residues": {},
+    "author_fields": {
+      "王呈瑄": 4,
+      "中国矿业大学": 2,
+      "安全工程学院": 2,
+      "16263597@cumt.edu.cn": 3,
+      "15905213607": 1,
+      "ORCID": 0,
+      "0009-0002-9609-2968": 0
+    },
+    "refs_present": true,
+    "ref_missing_markers": [],
+    "self_cites": {
+      "张玉": 2,
+      "赵军": 2,
+      "周敏琪": 2
+    },
+    "journal_name_count": 3,
+    "table_titles": {
+      "表1": 3,
+      "表2": 5,
+      "表3": 5,
+      "表4": 3,
+      "表5": 3
+    },
+    "figure_captions": {
+      "图1": 1,
+      "图2": 2,
+      "图3": 2
+    },
+    "page_numbers_1_to_9": true
+  },
+  "docx": {
+    "tables": 7,
+    "paragraphs_nonempty": 124,
+    "chars_paras": 24840,
+    "chars_all": 29860,
+    "images": 3
+  },
+  "number_reconciliation": {
+    "md_tokens": 750,
+    "pdf_tokens": 748,
+    "docx_tokens": 748,
+    "missing_in_pdf": [
+      "-0002",
+      "-2968",
+      "-9609",
+      "0009"
+    ],
+    "extra_in_pdf": [
+      "-2014",
+      "15905213607"
+    ],
+    "missing_in_docx": [
+      "-0002",
+      "-2968",
+      "-9609",
+      "0009"
+    ],
+    "extra_in_docx": [
+      "-2014",
+      "15905213607"
+    ],
+    "missing_pdf_equals_orcid": true,
+    "extra_pdf_allowed": true,
+    "missing_docx_equals_orcid": true,
+    "extra_docx_allowed": true,
+    "missing_pdf_not_orcid": [],
+    "extra_pdf_not_allowed": []
+  },
+  "anchors": [
+    {
+      "label": "2024 D_GE4 INJ010 中位份额",
+      "probe": "41.81",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 D_GE4 INJ050 中位份额",
+      "probe": "2.87",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 FAT INJ120 中位份额",
+      "probe": "45.13",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 配对差额 INJ120",
+      "probe": "+44.75",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 配对差额 INJ050",
+      "probe": "+19.96",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 配对差额 INJ010",
+      "probe": "-38.73",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 配对 INJ120 BH q",
+      "probe": "0.0006",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 配对 INJ010 BH q",
+      "probe": "0.0006",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 配对差额 INJ120",
+      "probe": "+38.34",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 配对差额 INJ050",
+      "probe": "+24.70",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 配对差额 INJ010",
+      "probe": "-38.05",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母 2024_D_GE4 INJ010",
+      "probe": "39.93",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母 2024_FAT INJ120",
+      "probe": "41.25",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母 2024_FAT INJ050",
+      "probe": "22.59",
+      "in_pdf": true
+    },
+    {
+      "label": "趋势 D_GE4 INJ010 中位变化",
+      "probe": "+2.65",
+      "in_pdf": true
+    },
+    {
+      "label": "趋势 D_GE4 INJ010 BH q",
+      "probe": "0.2064",
+      "in_pdf": true
+    },
+    {
+      "label": "趋势 FAT INJ120 BH q",
+      "probe": "0.1636",
+      "in_pdf": true
+    }
+  ],
+  "anchor_fail": [],
+  "checks": {
+    "gate_text_all_ok": true,
+    "pdf_pages_9": true,
+    "pdf_no_blank_or_short": true,
+    "pdf_no_residues": true,
+    "pdf_refs_1_to_23": true,
+    "pdf_self_cites_3": true,
+    "pdf_journal_name": true,
+    "pdf_page_numbers": true,
+    "docx_tables_7": true,
+    "docx_images_3": true,
+    "num_pdf_missing_only_orcid": true,
+    "num_pdf_extra_allowed": true,
+    "num_docx_missing_only_orcid": true,
+    "num_docx_extra_allowed": true,
+    "anchors_all_in_pdf": true
+  },
+  "verdict": "PASS"
+}
