@@ -1,0 +1,709 @@
+{
+ "source_cache": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-Eurostat伤害类型行业\\_cache\\hsw_n2_07_NR_2014_2024.json",
+ "source_cache_sha256_prefix": "a8518cc1dc9c8f14",
+ "n_rows": 1364,
+ "n_columns": 61,
+ "n_checks": 72,
+ "n_failed": 0,
+ "failed": [],
+ "checks": [
+  {
+   "name": "n_rows",
+   "got": 1364,
+   "expected": 1364,
+   "ok": true
+  },
+  {
+   "name": "n_countries",
+   "got": 31,
+   "expected": 31,
+   "ok": true
+  },
+  {
+   "name": "n_years",
+   "got": 2,
+   "expected": 2,
+   "ok": true
+  },
+  {
+   "name": "n_naces",
+   "got": 22,
+   "expected": 22,
+   "ok": true
+  },
+  {
+   "name": "has_data_2014_countries",
+   "got": 31,
+   "expected": 31,
+   "ok": true
+  },
+  {
+   "name": "has_data_2024_countries",
+   "got": 30,
+   "expected": 30,
+   "ok": true
+  },
+  {
+   "name": "uk_2024_no_data",
+   "got": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main countries",
+   "got": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "UK"
+   ],
+   "expected": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "UK"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 n_valid",
+   "got": 31,
+   "expected": 31,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 all_valid median INJ010",
+   "got": 0.412,
+   "expected": 0.412,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 all_valid median INJ030",
+   "got": 0.2635,
+   "expected": 0.2635,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 all_valid median INJ050",
+   "got": 0.0487,
+   "expected": 0.0487,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 all_valid median INJ120",
+   "got": 0.0085,
+   "expected": 0.0085,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main median INJ010",
+   "got": 0.4126,
+   "expected": 0.4126,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main median INJ030",
+   "got": 0.2544,
+   "expected": 0.2544,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main median INJ050",
+   "got": 0.049,
+   "expected": 0.049,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main median INJ120",
+   "got": 0.0085,
+   "expected": 0.0085,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 main n",
+   "got": 28,
+   "expected": 28,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main countries",
+   "got": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "UK"
+   ],
+   "expected": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SI",
+    "SK",
+    "UK"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2014 FAT n_valid",
+   "got": 31,
+   "expected": 31,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT all_valid median INJ010",
+   "got": 0.0262,
+   "expected": 0.0262,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT all_valid median INJ030",
+   "got": 0.0,
+   "expected": 0.0,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT all_valid median INJ050",
+   "got": 0.3065,
+   "expected": 0.3065,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT all_valid median INJ120",
+   "got": 0.3333,
+   "expected": 0.3333,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main median INJ010",
+   "got": 0.0262,
+   "expected": 0.0262,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main median INJ030",
+   "got": 0.0,
+   "expected": 0.0,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main median INJ050",
+   "got": 0.3008,
+   "expected": 0.3008,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main median INJ120",
+   "got": 0.3846,
+   "expected": 0.3846,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT main n",
+   "got": 25,
+   "expected": 25,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main countries",
+   "got": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "expected": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 n_valid",
+   "got": 30,
+   "expected": 30,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 all_valid median INJ010",
+   "got": 0.4181,
+   "expected": 0.4181,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 all_valid median INJ030",
+   "got": 0.2632,
+   "expected": 0.2632,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 all_valid median INJ050",
+   "got": 0.0287,
+   "expected": 0.0287,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 all_valid median INJ120",
+   "got": 0.0116,
+   "expected": 0.0116,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main median INJ010",
+   "got": 0.4181,
+   "expected": 0.4181,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main median INJ030",
+   "got": 0.254,
+   "expected": 0.254,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main median INJ050",
+   "got": 0.0287,
+   "expected": 0.0287,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main median INJ120",
+   "got": 0.0149,
+   "expected": 0.0149,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 main n",
+   "got": 28,
+   "expected": 28,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main countries",
+   "got": [
+    "AT",
+    "BG",
+    "CY",
+    "DE",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "HU",
+    "IS",
+    "LT",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "expected": [
+    "AT",
+    "BG",
+    "CY",
+    "DE",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "HU",
+    "IS",
+    "LT",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2024 FAT n_valid",
+   "got": 28,
+   "expected": 28,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT all_valid median INJ010",
+   "got": 0.0339,
+   "expected": 0.0339,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT all_valid median INJ030",
+   "got": 0.0,
+   "expected": 0.0,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT all_valid median INJ050",
+   "got": 0.2587,
+   "expected": 0.2587,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT all_valid median INJ120",
+   "got": 0.3875,
+   "expected": 0.3875,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main median INJ010",
+   "got": 0.0334,
+   "expected": 0.0334,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main median INJ030",
+   "got": 0.0,
+   "expected": 0.0,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main median INJ050",
+   "got": 0.2468,
+   "expected": 0.2468,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main median INJ120",
+   "got": 0.4513,
+   "expected": 0.4513,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main n",
+   "got": 20,
+   "expected": 20,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 unk/total median %",
+   "got": 1.1305,
+   "expected": 1.13,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 unk/total max %",
+   "got": 95.21,
+   "expected": 95.21,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT all_UNK countries",
+   "got": [
+    "IE"
+   ],
+   "expected": [
+    "IE"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2024 FAT all_OTH countries",
+   "got": [
+    "LU"
+   ],
+   "expected": [
+    "LU"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 b-flag geos",
+   "got": [
+    "BE",
+    "EL",
+    "FR",
+    "NL",
+    "NO"
+   ],
+   "expected": [
+    "BE",
+    "EL",
+    "FR",
+    "NL",
+    "NO"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 b-flag count",
+   "got": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT b-flag geos",
+   "got": [
+    "BE",
+    "EL",
+    "FR",
+    "NL",
+    "NO"
+   ],
+   "expected": [
+    "BE",
+    "EL",
+    "FR",
+    "NL",
+    "NO"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2024 FAT b-flag count",
+   "got": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "name": "2014 D_GE4 b_flag cells TOTAL-nace",
+   "got": 5,
+   "expected": 5,
+   "ok": true
+  },
+  {
+   "name": "2014 FAT b_flag cells TOTAL-nace",
+   "got": 5,
+   "expected": 5,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 C INJ010 median %",
+   "got": 46.45,
+   "expected": 46.45,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 H INJ030 median %",
+   "got": 33.01,
+   "expected": 33.01,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 O INJ030 median %",
+   "got": 37.42,
+   "expected": 37.42,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT H INJ120 median %",
+   "got": 52.08,
+   "expected": 52.08,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT F INJ120 median %",
+   "got": 39.17,
+   "expected": 39.17,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT C INJ120 median %",
+   "got": 33.33,
+   "expected": 33.33,
+   "ok": true
+  },
+  {
+   "name": "2024 D_GE4 sections with >=10 countries",
+   "got": 21,
+   "expected": 21,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT main sections with >=10 countries",
+   "got": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "M",
+    "N",
+    "O"
+   ],
+   "expected": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "M",
+    "N",
+    "O"
+   ],
+   "ok": true
+  },
+  {
+   "name": "2024 FAT A n main",
+   "got": 17,
+   "expected": 17,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT F n main",
+   "got": 18,
+   "expected": 18,
+   "ok": true
+  },
+  {
+   "name": "2024 FAT C n main",
+   "got": 20,
+   "expected": 20,
+   "ok": true
+  }
+ ]
+}
