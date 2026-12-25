@@ -1,0 +1,549 @@
+{
+ "n_checks": 113,
+ "violations": [],
+ "checks": [
+  [
+   "S4 s12 n_pairs D_GE4 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ010 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ020 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ030 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ040 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ050 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ060 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ070 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ080 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ090 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ100 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ110 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median D_GE4 INJ120 matches stage2",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries D_GE4 match s12",
+   true
+  ],
+  [
+   "S4 s12 n_pairs FAT matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ010 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ020 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ030 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ040 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ050 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ060 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ070 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ080 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ090 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ100 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ110 matches stage2",
+   true
+  ],
+  [
+   "S4 s12 median FAT INJ120 matches stage2",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL countries FAT match s12",
+   true
+  ],
+  [
+   "S4 TOTAL D_GE4 n_pairs == 27",
+   true
+  ],
+  [
+   "S4 TOTAL FAT n_pairs == 19",
+   true
+  ],
+  [
+   "S1 2024 TOTAL rows with data == 30",
+   true
+  ],
+  [
+   "S1 UK is the only no-data row in 2024",
+   true
+  ],
+  [
+   "S1 no break-in-series flag in 2024",
+   true
+  ],
+  [
+   "S1 D_GE4 valid 30",
+   true
+  ],
+  [
+   "S1 D_GE4 main 28",
+   true
+  ],
+  [
+   "S1 D_GE4 thr10 26",
+   true
+  ],
+  [
+   "S1 D_GE4 thr5 25",
+   true
+  ],
+  [
+   "S1 D_GE4 main list",
+   true
+  ],
+  [
+   "S1 FAT valid 28",
+   true
+  ],
+  [
+   "S1 FAT main 20",
+   true
+  ],
+  [
+   "S1 FAT thr10 19",
+   true
+  ],
+  [
+   "S1 FAT thr5 14",
+   true
+  ],
+  [
+   "S1 FAT ge20 15",
+   true
+  ],
+  [
+   "S1 FAT ge10 17",
+   true
+  ],
+  [
+   "S1 FAT main list",
+   true
+  ],
+  [
+   "S1 FAT invalid IE, LU",
+   true
+  ],
+  [
+   "S2 2014 D_GE4 n 28",
+   true
+  ],
+  [
+   "S2 2014 FAT n 25",
+   true
+  ],
+  [
+   "S3 2024 D_GE4 n 28",
+   true
+  ],
+  [
+   "S3 2024 FAT n 20",
+   true
+  ],
+  [
+   "S3 Wilson n 20",
+   true
+  ],
+  [
+   "S4 D_GE4 s12 n 27",
+   true
+  ],
+  [
+   "S4 FAT s12 n 19",
+   true
+  ],
+  [
+   "S4 restricted TOTAL D_GE4 n 23",
+   true
+  ],
+  [
+   "S4 restricted TOTAL FAT n 17",
+   true
+  ],
+  [
+   "S5 s13 2024 values",
+   true
+  ],
+  [
+   "S5 s13 2014 values",
+   true
+  ],
+  [
+   "S5 TOTAL 2024 values",
+   true
+  ],
+  [
+   "S5 TOTAL 2014 values",
+   true
+  ],
+  [
+   "S5 thr10 n 26/19",
+   true
+  ],
+  [
+   "S5 thr05 n 25/14",
+   true
+  ],
+  [
+   "S5 ge20 n 15/21",
+   true
+  ],
+  [
+   "S5 ge10 n 17/22",
+   true
+  ],
+  [
+   "S5 b excl n 22",
+   true
+  ],
+  [
+   "S5 b excl INJ120 +39.76",
+   true
+  ],
+  [
+   "S5 b excl change D_GE4 INJ010 +2.65",
+   true
+  ],
+  [
+   "S5 b excl change FAT INJ120 +6.48",
+   true
+  ],
+  [
+   "S5 fixed panel 41.86",
+   true
+  ],
+  [
+   "S5 fixed panel FAT INJ120 43.59",
+   true
+  ],
+  [
+   "S5 leave-one ranges INJ120",
+   true
+  ],
+  [
+   "S5 FAT filter diff 16.67",
+   true
+  ],
+  [
+   "S5 pooled leading counts 3/8",
+   true
+  ],
+  [
+   "S5 weighted 2024 INJ120 +37.68",
+   true
+  ],
+  [
+   "S5 weighted 2014 INJ120 +30.00",
+   true
+  ],
+  [
+   "S5 EU27 D_GE4 INJ010 30.71",
+   true
+  ],
+  [
+   "S5 EU27 FAT INJ120 32.83",
+   true
+  ],
+  [
+   "S5 leading changed D_GE4 H,J,S",
+   true
+  ],
+  [
+   "S5 leading FAT ties A,B,M,O",
+   true
+  ],
+  [
+   "S5 excl DE IS IT INJ120 +46.61",
+   true
+  ],
+  [
+   "S6 sectors 21",
+   true
+  ],
+  [
+   "S7 sectors 11",
+   true
+  ],
+  [
+   "S8 plan title line",
+   true
+  ],
+  [
+   "S8 plan contains date and questions",
+   true
+  ],
+  [
+   "SS1 source figure exists .tif",
+   true
+  ],
+  [
+   "SS1 figure hash copy matches .tif",
+   true
+  ],
+  [
+   "SS1 source figure exists .png",
+   true
+  ],
+  [
+   "SS1 figure hash copy matches .png",
+   true
+  ],
+  [
+   "SS2 source figure exists .tif",
+   true
+  ],
+  [
+   "SS2 figure hash copy matches .tif",
+   true
+  ],
+  [
+   "SS2 source figure exists .png",
+   true
+  ],
+  [
+   "SS2 figure hash copy matches .png",
+   true
+  ]
+ ],
+ "files": {
+  "S1": {
+   "path": "补充材料\\补充表S1_2024年国家主样本名单与排除情况.md",
+   "chars": 4140,
+   "bytes": 5793,
+   "sha256": "39f9fea36d882de93aa11a056d0091e1bce257f4a31a864774a9b4560cfd051e"
+  },
+  "S2": {
+   "path": "补充材料\\补充表S2_2014年国家层面伤害类型构成中位份额与TOTAL分母对照.md",
+   "chars": 1754,
+   "bytes": 2654,
+   "sha256": "9257358043743fe264f1a6cb0784647a3acf82fc1fd69949a22119257666ea61"
+  },
+  "S3": {
+   "path": "补充材料\\补充表S3_2024年国家间离散度与FAT国家层Wilson区间汇总.md",
+   "chars": 3308,
+   "bytes": 4710,
+   "sha256": "7e2d4d81db136761bf51c5fe453b90c25a27324eb48d90408e43aa4ae4ee646f"
+  },
+  "S4": {
+   "path": "补充材料\\补充表S4_无限定共同面板2014至2024年配对变化.md",
+   "chars": 6721,
+   "bytes": 9069,
+   "sha256": "724b9308def37675544d9a1c2eb3bc958d48e83bee712afa40b3e6840f453afd"
+  },
+  "S5": {
+   "path": "补充材料\\补充表S5_敏感性分析汇总.md",
+   "chars": 2481,
+   "bytes": 3942,
+   "sha256": "77a55e418b42e9f9f943f4a26c0318d0fd19f7f5df524b59ac39360a9e3caf78"
+  },
+  "S6": {
+   "path": "补充材料\\补充表S6_2024年行业层D_GE4全部12类中位份额.md",
+   "chars": 2798,
+   "bytes": 3401,
+   "sha256": "c93fee218f5ac3558ffc6b30a3352807aa43443fcdd70a54c99c9a9512d222e3"
+  },
+  "S7": {
+   "path": "补充材料\\补充表S7_2024年行业层FAT全部12类中位份额与致死计数.md",
+   "chars": 2041,
+   "bytes": 2710,
+   "sha256": "1a92892751fd691569fbd48ac03adf564b7d290ee558b211b1460061ef24058d"
+  },
+  "S8": {
+   "path": "补充材料\\补充表S8_带日期分析计划_2026-12-25.md",
+   "chars": 6353,
+   "bytes": 12796,
+   "sha256": "095ed89a7b21142b5847d4a528fafc8180140217601daf335c7868f41d50219b"
+  },
+  "CAP": {
+   "path": "补充材料\\补充图注.md",
+   "chars": 1148,
+   "bytes": 1465,
+   "sha256": "8508461fde141b5b6551c64e0bf72aa9f8bf404c2aa787749b229556d237b781"
+  },
+  "INDEX": {
+   "path": "补充材料\\补充材料清单.md",
+   "chars": 2294,
+   "bytes": 3863,
+   "sha256": "6226d272a719a1c666065e0b0efa51c0b341ceef6d637345f32acb3b975a1b80"
+  },
+  "S1.tif": {
+   "path": "补充材料\\补充图S1_行业层FAT构成与行业配对差.tif",
+   "bytes": 2129844,
+   "sha256": "24ccd03010848a4060e1203002325829bda78b4b3e402336d78876c9853f5c26",
+   "source": "figures\\Figure5_sector_FAT_and_paired.tif"
+  },
+  "S1.png": {
+   "path": "补充材料\\补充图S1_行业层FAT构成与行业配对差.png",
+   "bytes": 272864,
+   "sha256": "d71f822067ec7732a399d5ca9ccbfd86590ca0cbb40465c26f53582902ad0bbc",
+   "source": "figures\\Figure5_sector_FAT_and_paired.png"
+  },
+  "S2.tif": {
+   "path": "补充材料\\补充图S2_2014与2024年样本流与报告完整度.tif",
+   "bytes": 776878,
+   "sha256": "639e43a6216bad2831c02c11e947ec47b5101536cbd884ee20d1475c31642a46",
+   "source": "figures\\Figure1_sample_flow.tif"
+  },
+  "S2.png": {
+   "path": "补充材料\\补充图S2_2014与2024年样本流与报告完整度.png",
+   "bytes": 130690,
+   "sha256": "4dc53244f4baa29edd4fae69564b58eeb3a7badcb8846b9d5c33d874e9908180",
+   "source": "figures\\Figure1_sample_flow.png"
+  }
+ },
+ "s4_total_json": {
+  "path": "results_supp_s4_unrestricted_total.json",
+  "bytes": 10220,
+  "sha256": "80edba3aba31a98802902286777c52f325b93c3318a948603e803f7910b91ea8"
+ }
+}
