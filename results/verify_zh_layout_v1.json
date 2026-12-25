@@ -1,0 +1,434 @@
+{
+  "checks": 80,
+  "failures": 0,
+  "pdf_pages": 9,
+  "md_sha256": "f076999413087b0eafdca07e77a050d4cbca1d5ec8131db30a9540bd3011add3",
+  "section_cols": [
+    [
+      "1"
+    ],
+    [
+      "2"
+    ],
+    [
+      "1"
+    ]
+  ],
+  "img_widths_cm": [
+    15.9,
+    15.9,
+    15.2
+  ],
+  "table_row_counts": [
+    5,
+    5,
+    13,
+    13,
+    13,
+    22,
+    12
+  ],
+  "superscript_citation_runs": 34,
+  "checks_detail": [
+    {
+      "name": "md_sha_unchanged",
+      "ok": true,
+      "detail": "f076999413087b0eafdca07e77a050d4cbca1d5ec8131db30a9540bd3011add3"
+    },
+    {
+      "name": "pdf_pages_8_or_9",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "sections_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "section_cols_1_2_1",
+      "ok": true,
+      "detail": "[['1'], ['2'], ['1']]"
+    },
+    {
+      "name": "a4_page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "margins_1.8cm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "title_23_cjk",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "affiliation_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keywords_5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_keywords",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cn_classification",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all_body_paragraphs_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "omml_formula_present",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "superscript_citation_runs",
+      "ok": true,
+      "detail": "34"
+    },
+    {
+      "name": "body_citation_tokens[23]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:1 引言",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:2 数据与方法",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:2.1 数据来源与指标",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:2.2 样本构建与定义",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:2.3 结局与统计分析",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:2.4 研究规模、偏倚与缺失",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3 结果",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.1 样本覆盖、报告完整度与旗标",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.2 国家层面伤害类型构成",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.3 同国同年FAT减D_GE4配对差",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.4 2014至2024年变化",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.5 行业层非致死构成与首位类型",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.6 行业层致死构成与配对差",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:3.7 国家间离散度与敏感性分析",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:4 讨论",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:5 结论",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:声明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:参考文献",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "heading:补充材料",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refs_23",
+      "ok": true,
+      "detail": "23"
+    },
+    {
+      "name": "tables_7",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "table_objects_have_content",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "images_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "images_full_width",
+      "ok": true,
+      "detail": "[15.9, 15.9, 15.2]"
+    },
+    {
+      "name": "fig_captions_zh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_captions_en",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_cells_7.5pt",
+      "ok": true,
+      "detail": "{7.5}"
+    },
+    {
+      "name": "body_10.5pt",
+      "ok": true,
+      "detail": "{10.5}"
+    },
+    {
+      "name": "body_eastAsia_SimSun",
+      "ok": true,
+      "detail": "{'宋体'}"
+    },
+    {
+      "name": "table_row_counts",
+      "ok": true,
+      "detail": "[5, 5, 13, 13, 13, 22, 12]"
+    },
+    {
+      "name": "fig_size:图1_国家构成",
+      "ok": true,
+      "detail": "((3764, 2417), 15.9)"
+    },
+    {
+      "name": "fig_tif_exists:图1_国家构成",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_size:图2_配对差",
+      "ok": true,
+      "detail": "((3764, 1637), 15.9)"
+    },
+    {
+      "name": "fig_tif_exists:图2_配对差",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_size:图3_行业层",
+      "ok": true,
+      "detail": "((3588, 2642), 15.2)"
+    },
+    {
+      "name": "fig_tif_exists:图3_行业层",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_source_identical:图1_国家构成_source.csv",
+      "ok": true,
+      "detail": "(49, 49)"
+    },
+    {
+      "name": "fig_source_identical:图2_配对差_source.csv",
+      "ok": true,
+      "detail": "(25, 25)"
+    },
+    {
+      "name": "fig_source_identical:图3_行业层_source.csv",
+      "ok": true,
+      "detail": "(22, 22)"
+    },
+    {
+      "name": "no_residue:**",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_residue:|---",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_residue:$$",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_residue:\\frac",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_residue:## ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_all_pages_text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:44.75",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:19.96",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:38.73",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:41.81",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:45.13",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:24.68",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:1,364",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:STROBE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_key:16263597@cumt.edu.cn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_figures_present",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "pdf_no_placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "end_block:收稿日期：2026-12-25",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "end_block:作者简介：王呈瑄",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "end_block:通信作者：王呈瑄",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "end_block:通信地址：江苏省徐州市大学路1号",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
