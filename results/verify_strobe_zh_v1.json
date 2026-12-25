@@ -1,0 +1,16 @@
+{
+ "checks": 492,
+ "failures": 0,
+ "verdict": "PASS",
+ "manuscript_lines": 326,
+ "manuscript_chars": 31817,
+ "manuscript_nows": 28584,
+ "manuscript_bytes": 51495,
+ "manuscript_sha256": "f076999413087b0eafdca07e77a050d4cbca1d5ec8131db30a9540bd3011add3",
+ "strobe_rows": 34,
+ "reported": 33,
+ "na": 1,
+ "checklist_chars": 16101,
+ "checklist_bytes": 29807,
+ "fails": []
+}
