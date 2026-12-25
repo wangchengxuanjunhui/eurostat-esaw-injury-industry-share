@@ -1,0 +1,662 @@
+{
+ "n_checks": 164,
+ "failures": 0,
+ "checks": [
+  {
+   "ok": true,
+   "msg": "Figure1_sample_flow.png exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1_sample_flow.tif exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2_national_composition.png exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2_national_composition.tif exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3_paired_difference.png exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3_paired_difference.tif exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_D_GE4.png exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_D_GE4.tif exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_FAT_and_paired.png exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_FAT_and_paired.tif exists and >50KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1_source.csv exists"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2_source.csv exists"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3_source.csv exists"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_source.csv exists"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_source.csv exists"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 source 4 rows"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 valid 2014_D_GE4"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 main 2014_D_GE4"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 valid 2014_FAT"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 main 2014_FAT"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 valid 2024_D_GE4"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 main 2024_D_GE4"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 valid 2024_FAT"
+  },
+  {
+   "ok": true,
+   "msg": "Figure1 main 2024_FAT"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 source 48 rows (4 groups x 12 types)"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ010"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ020"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ030"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ040"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ050"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ060"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ070"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ080"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ090"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ100"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ110"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 D_GE4 INJ120"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ010"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ020"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ030"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ040"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ050"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ060"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ070"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ080"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ090"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ100"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ110"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2024 FAT INJ120"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ010"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ020"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ030"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ040"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ050"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ060"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ070"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ080"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ090"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ100"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ110"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 D_GE4 INJ120"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ010"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ020"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ030"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ040"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ050"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ060"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ070"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ080"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ090"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ100"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ110"
+  },
+  {
+   "ok": true,
+   "msg": "Figure2 median 2014 FAT INJ120"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 source 24 rows"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ010"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ020"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ030"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ040"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ050"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ060"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ070"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ080"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ090"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ100"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ110"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2024 INJ120"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ010"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ020"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ030"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ040"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ050"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ060"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ070"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ080"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ090"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ100"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ110"
+  },
+  {
+   "ok": true,
+   "msg": "Figure3 median 2014 INJ120"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 source 21 rows"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n A"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 A"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n B"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 B"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n C"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 C"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n D"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 D"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n E"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 E"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n F"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 F"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n G"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 G"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n H"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 H"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n I"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 I"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n J"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 J"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n K"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 K"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n L"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 L"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n M"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 M"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n N"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 N"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n O"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 O"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n P"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 P"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n Q"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n R"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 R"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n S"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 S"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n T"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 T"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 n U"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 INJ010 U"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 source 11 rows"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 A"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 A"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 B"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 B"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 C"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 C"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 E"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 E"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 F"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 F"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 G"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 G"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 H"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 H"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 I"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 I"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 M"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 M"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 N"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 N"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ010 O"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 paired INJ120 O"
+  }
+ ]
+}
