@@ -1,0 +1,13 @@
+{
+  "generated_by": "阶段3-Eurostat伤害类型行业/figures/make_figures.py",
+  "source": "阶段2-Eurostat伤害类型行业/results_stage2.json (and injury_industry_panel.csv)",
+  "generated_on": "2026-12-25",
+  "figures": [
+    {"label": "Figure 1", "files": ["Figure1_sample_flow.png", "Figure1_sample_flow.tif"], "source_data": "Figure1_source.csv", "content": "Sample flow and reporting completeness, 2014 and 2024, by severity"},
+    {"label": "Figure 2", "files": ["Figure2_national_composition.png", "Figure2_national_composition.tif"], "source_data": "Figure2_source.csv", "content": "National injury type composition in the 2024 and 2014 main samples (median, IQR)"},
+    {"label": "Figure 3", "files": ["Figure3_paired_difference.png", "Figure3_paired_difference.tif"], "source_data": "Figure3_source.csv", "content": "Within-country-year FAT minus D_GE4 differences in injury type shares, 2024 and 2014 (median, bootstrap 95% CI)"},
+    {"label": "Figure 4", "files": ["Figure4_sector_D_GE4.png", "Figure4_sector_D_GE4.tif"], "source_data": "Figure4_source.csv", "content": "Sector-level D_GE4 injury type composition 2024 (heatmap) and leading type gap"},
+    {"label": "Figure 5", "files": ["Figure5_sector_FAT_and_paired.png", "Figure5_sector_FAT_and_paired.tif"], "source_data": "Figure5_source.csv", "content": "Sector-level FAT composition 2024 (heatmap) and sector paired differences INJ010 (P4) and INJ120 (P5)"}
+  ],
+  "verification": "verify_figures.py / verify_figures.json (164 checks, 0 failures); all five PNG files inspected by eye; TIFF compressed with LZW at 600 dpi; PNG at 300 dpi"
+}
