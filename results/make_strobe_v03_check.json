@@ -1,0 +1,19 @@
+{
+  "file": "STROBE_checklist_v0.3.md",
+  "manuscript": "Manuscript_draft_v0.3.md",
+  "manuscript_lines": 645,
+  "manuscript_chars": 98111,
+  "manuscript_bytes": 98616,
+  "abstract_words": 196,
+  "references": 20,
+  "table_titles": 11,
+  "figure_legends": 5,
+  "rows": 34,
+  "reported": 32,
+  "partial": 0,
+  "pending": 1,
+  "na": 1,
+  "chars": 17538,
+  "bytes": 29731,
+  "sha256": "205edc5904640ff1e12dfecf822238294e886abae4eee6a0534133d8d5f0bf06"
+}
