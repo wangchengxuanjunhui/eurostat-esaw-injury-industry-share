@@ -64,5 +64,5 @@
 
 ## 后续步骤
 
-- STROBE_checklist_v0.3.md 已完成 v0.3 对齐（2026-12-25，34 子项 Reported 32、Pending 1、N/A 1，`verify_strobe_v03.py` 断言通过）。下一步：公开仓库首建（按 v0.3，含稿件与脚本与结果与图件）、按《中国安全生产科学技术》写中文投稿稿并检索核验 2 至 3 条本刊自引、生成补充表、排版、门 A 逐页目检、门 C、复核在投锁后投稿。
+- STROBE_checklist_v0.3.md 已完成 v0.3 对齐（2026-12-25，34 子项 Reported 32、Pending 1、N/A 1，`verify_strobe_v03.py` 断言通过）。公开仓库已首建并同步 v0.3（2026-12-25 本轮，仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-injury-industry-share，63 个文件 blob 一致，含 Manuscript v0.1 至 v0.3、STROBE v0.3、门禁核验 v0.1 至 v0.3、对抗自审 v0.1 与 v0.2、分析计划、代码、结果、图件与数据缓存）。下一步：按《中国安全生产科学技术》写中文投稿稿并检索核验 2 至 3 条本刊自引、生成补充表、排版、门 A 逐页目检、门 C、复核在投锁后投稿。
 - Eurostat Statistics Explained 站点 2026-12-23 至 2027-01-04 停机，官方产品原文与 2023 年具体数值留待恢复后补核，稿件 L27 与参考文献 8 仅作定性引用。
