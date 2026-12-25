@@ -1,7 +1,7 @@
 # 质量门禁报告（paper_quality_gate）
 
 目录：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-Eurostat伤害类型行业
-时间：2026-12-25 21:01
+时间：2026-12-25 21:53
 
 - 创新性：40/40
 - 学术性：30/30
