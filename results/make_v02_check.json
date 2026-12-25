@@ -1,0 +1,198 @@
+{
+ "n_edits": 32,
+ "failures": 0,
+ "edits": [
+  {
+   "edit": 1,
+   "old_prefix": "> **DRAFT v0.1 — Process Safety and Environmental Protection",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 2,
+   "old_prefix": "Injury type profiles of occupational accidents across sector",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 3,
+   "old_prefix": "Two alternative denominators were examined: the sum of the 1",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 4,
+   "old_prefix": "The dataset covers 2014 to 2024 in other Eurostat tables, an",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 5,
+   "old_prefix": "S3, the 2014 to 2024 within-country paired change in the nat",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 6,
+   "old_prefix": "Significance was judged against the pre-specified primary ou",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 7,
+   "old_prefix": "Analyses were performed in Python 3.14.7 with NumPy 2.5.3, p",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 8,
+   "old_prefix": "the remaining types each had a median below 1%.",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 9,
+   "old_prefix": "the remaining types had a median of 0.00%.",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 10,
+   "old_prefix": "INJ080 7.14%, INJ020 6.25%, INJ060 2.63% and INJ010 2.62%.",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 11,
+   "old_prefix": "The remaining types had median differences of -1.12 to 0.00 ",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 12,
+   "old_prefix": "In 2014, INJ030 differed by -22.01 points, INJ020 by -11.09 ",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 13,
+   "old_prefix": "Table 4 shows the within-country paired change from 2014 to ",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 14,
+   "old_prefix": "For FAT (19 countries in the main sample in both years), the",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 15,
+   "old_prefix": "and the number of countries with fewer than 10 fatal acciden",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 16,
+   "old_prefix": "In seven of the 11 sections multiple injuries (INJ120) had t",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 17,
+   "old_prefix": "and O -23.21 (n = 15; CI -43.75 to -18.56; 1/13; q = 0.0029)",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 18,
+   "old_prefix": "In A, the second-highest median type was INJ120 at 22.22% af",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 19,
+   "old_prefix": "This descriptive ecological analysis of Eurostat ESAW data f",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 20,
+   "old_prefix": "They extend the EU-level statement of the official statistic",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 21,
+   "old_prefix": "At sector level, the injury type composition varied with the",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 22,
+   "old_prefix": "Between 2014 and 2024, the national composition changed only",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 23,
+   "old_prefix": "The main analysis therefore used the 12-type sum as the main",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 24,
+   "old_prefix": "For safety engineering and occupational safety management, t",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 25,
+   "old_prefix": "This study has several limitations. It is an ecological anal",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 26,
+   "old_prefix": "Across 31 European countries in 2014 and 2024, the injury ty",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 27,
+   "old_prefix": "Note. Shares use the sum of 12 classified injury types as de",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 28,
+   "old_prefix": "Note. Within-country-year difference = FAT share minus D_GE4",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 29,
+   "old_prefix": "Note. Change = 2024 share minus 2014 share in percentage poi",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 30,
+   "old_prefix": "Note. pp = percentage points. Main analysis uses the 12 clas",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 31,
+   "old_prefix": "**Figure 2.** National injury type composition in the 2024 a",
+   "occurrences": 1,
+   "ok": true
+  },
+  {
+   "edit": 32,
+   "old_prefix": "**Figure 3.** Within-country-year FAT minus D_GE4 difference",
+   "occurrences": 1,
+   "ok": true
+  }
+ ]
+}
