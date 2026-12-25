@@ -1,0 +1,27 @@
+{
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-Eurostat伤害类型行业\\Manuscript_zh_v1_期刊排版.docx",
+  "sections": 3,
+  "section_cols": [
+    [
+      "1"
+    ],
+    [
+      "2"
+    ],
+    [
+      "1"
+    ]
+  ],
+  "tables": 7,
+  "inline_shapes": 3,
+  "paragraphs": 129,
+  "formula_omml": true,
+  "title": "欧洲21个行业职业事故伤害类型构成及严重度差异分析",
+  "title_cjk_count": 23,
+  "margins_cm": [
+    1.8,
+    1.8
+  ],
+  "body_leading_pt": 11.6,
+  "figures": "figures_zh_journal native 600dpi width (图1/图2 15.9 cm, 图3 15.2 cm)"
+}
