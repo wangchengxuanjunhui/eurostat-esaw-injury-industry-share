@@ -1,0 +1,20 @@
+{
+  "source": "Manuscript_draft_v0.2.md",
+  "output": "Manuscript_draft_v0.3.md",
+  "replacements": 12,
+  "log": [
+    "header_v03",
+    "footer_v03",
+    "P1new1_abstract_nominal",
+    "abstract_final_sentence_shortened",
+    "P1new1_discussion_nominal",
+    "P1new1_s36_nominal",
+    "P1new2_s35_observed_largest_smallest",
+    "P1new2_s35_observed_largest_inj060_inj050",
+    "P1new2_table5_note",
+    "P2-1_s38_eu27_positioning",
+    "P2-1_table8_note",
+    "P2new1_china_applicability_paragraph"
+  ],
+  "status": "ok"
+}
